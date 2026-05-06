@@ -37,7 +37,7 @@
 
 
 
-<canvas id="teak-3d-background"></canvas> 
+
 <section class="teak-hero sofa-sets-product-spotlight">
 <div class="hero-inner" data-aos="slide-right">
 <h1>Luxury Teak <br> <span>Wood Sofa Sets</span></h1>
@@ -47,7 +47,7 @@
 
 
 <section class="cot-products-listing">
-<canvas id="teak-3d-background"></canvas> 
+
 <div class="product-item">
 <div class="product-image-box" data-aos="slide-left">
 <img src="images/Bedroom/Floating Bed Frame.avif" alt="Majestic King Size Cot">
@@ -116,14 +116,25 @@ class="whatsapp-btn btn-filled" target="_blank">
 </a>
 </div>
 </div>
+
+  <div id="products"></div>
+
+
+
+<script src="products.js"></script>
 </section>
 
+
+
+<script>
+  loadProducts("sofa");
+</script>
 
 <hr class="a-line">
 
 
 <footer class="footer">
-<canvas id="teak-3d-background"></canvas> 
+
 <div class="footer-grid">
 <div class="footer-about">
 <h3>Patnala Furniture</h3>
@@ -182,5 +193,12 @@ class="footer-logo-img">
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <canvas id="teak-3d-background"></canvas>
-<script src="script.js"></script> </body>
+<script src="script.js"></script> 
+
+<script>
+  AOS.init();
+</script>
+
+
+</body>
 </html>

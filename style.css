@@ -888,3 +888,42 @@ border-radius: 15px;
 .footer-logo {
 margin-bottom: 10px;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#products{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  padding:20px;
+}
+
+.card{
+  background:#1e293b;
+  color:white;
+  padding:15px;
+  border-radius:12px;
+}
+
+.img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+  border-radius:10px;
+}

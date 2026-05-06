@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="admin.css">
+
+  <!-- ICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="center">
+
+  <!-- 🔐 LOGIN -->
+  <div id="loginBox">
+
+    <h2>
+      <i class="fas fa-user-shield"></i>
+      Admin Login
+    </h2>
+
+    <input id="username" placeholder="Username">
+
+    <input id="password"
+           type="password"
+           placeholder="Password">
+
+    <button onclick="login()">
+      <i class="fas fa-lock"></i>
+      Login
+    </button>
+
+  </div>
+
+
+  <!-- 🎛️ DASHBOARD -->
+  <div id="dashboard" style="display:none;">
+
+    <h2>
+      <i class="fas fa-gauge"></i>
+      Dashboard
+    </h2>
+
+    <!-- PRODUCT FORM -->
+<input id="collectionName"
+       placeholder="Collection Name">
+
+    <!-- BIG HEADING -->
+    <input id="name"
+           placeholder="Product Name">
+
+    <!-- PRICE -->
+    <input id="price"
+           placeholder="Price">
+
+    <!-- SMALL HEADING -->
+    <select id="category">
+
+      <option value="cot">
+        🛏 Cot
+      </option>
+
+      <option value="sofa">
+        🛋 Sofa Sets
+      </option>
+
+      <option value="diwan">
+        🪵 Diwan Cot
+      </option>
+
+      <option value="chair">
+        🪑 Chair
+      </option>
+
+      <option value="accessories">
+        🧩 Accessories
+      </option>
+
+      <option value="marriage">
+        💍 Marriage Kit
+      </option>
+
+    </select>
+
+    <!-- IMAGE -->
+    <input id="image"
+           placeholder="Image URL">
+
+    <!-- DESCRIPTION -->
+    <textarea id="description"
+              placeholder="Description"></textarea>
+
+    <!-- ADD BUTTON -->
+    <button onclick="addProduct()">
+      <i class="fas fa-plus"></i>
+      Add Product
+    </button>
+
+    <!-- LOGOUT -->
+    <button onclick="logout()">
+      <i class="fas fa-right-from-bracket"></i>
+      Logout
+    </button>
+
+    <!-- PRODUCT LIST -->
+    <h3>
+      <i class="fas fa-box"></i>
+      Products
+    </h3>
+
+    <div id="list"></div>
+
+  </div>
+
+</div>
+
+<!-- JS -->
+<script src="admin.js"></script>
+
+</body>
+</html>

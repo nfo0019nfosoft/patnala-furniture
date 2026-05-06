@@ -180,20 +180,16 @@ document.querySelector(".teak-navbar").classList.toggle("active");
 
 
 
-
-
-
-      async function loadProducts(category) {
+async function loadProducts(category) {
   const res = await fetch(`http://localhost:5000/products/${category}`);
   const data = await res.json();
 
-  const container = document.getElementById("products");
-
-  container.innerHTML = data.map(p => `
-    <div class="card">
-      <img src="${p.image}" />
-      <h3>${p.name}</h3>
-      <p>₹ ${p.price}</p>
-    </div>
-  `).join("");
+  document.getElementById("products").innerHTML =
+    data.map(p => `
+      <div class="card">
+        <img src="${p.image}" />
+        <h3>${p.name}</h3>
+        <p>₹ ${p.price}</p>
+      </div>
+    `).join("");
 }
