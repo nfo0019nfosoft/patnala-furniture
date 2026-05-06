@@ -1,176 +1,265 @@
 /* 🔥 GOOGLE FONT */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-body {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  background: linear-gradient(135deg, #0f172a, #020617);
-  color: white;
-  min-height: 100vh;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* BODY */
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:
+  linear-gradient(135deg,#020617,#0f172a);
+
+  color:white;
+
+  min-height:100vh;
 }
 
 /* CENTER */
-.center {
-  width: 100%;
-  padding: 20px;
-  box-sizing: border-box;
+.center{
+
+  width:100%;
+
+  max-width:900px; /* 🔥 SMALL WIDTH */
+
+  margin:auto;
+
+  padding:20px;
 }
 
 /* LOGIN BOX */
-#loginBox {
-  background: rgba(30, 41, 59, 0.95);
+#loginBox{
 
-  padding: 25px;
+  width:100%;
 
-  border-radius: 16px;
+  max-width:300px;
 
-  width: 320px;
+  margin:70px auto;
 
-  margin: 80px auto;
+  padding:24px;
 
-  backdrop-filter: blur(10px);
+  border-radius:18px;
 
-  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+  background:#111827;
 
-  text-align: center;
+  box-shadow:
+  0 0 20px rgba(0,0,0,0.4);
+
+  text-align:center;
 }
 
 /* DASHBOARD */
-#dashboard {
+#dashboard{
 
-  display: none;
+  width:100%;
 
-  width: 100%;
-
-  max-width: 1400px;
-
-  margin: auto;
-
-  padding: 10px;
+  margin:auto;
 }
 
 /* TITLES */
 h2,
-h3 {
+h3{
 
-  text-align: center;
+  text-align:center;
 
-  margin-bottom: 15px;
+  margin-bottom:18px;
 
-  font-size: 30px;
+  font-size:30px;
+
+  font-weight:700;
 }
 
 /* INPUTS */
 input,
 select,
-textarea {
+textarea{
 
-  width: 100%;
+  width:100%;
 
-  margin: 8px 0;
+  margin-top:12px;
 
-  padding: 14px;
+  padding:13px;
 
-  border-radius: 10px;
+  border:none;
 
-  border: none;
+  outline:none;
 
-  outline: none;
+  border-radius:14px;
 
-  background: #1e293b;
+  background:#1e293b;
 
-  color: white;
+  color:white;
 
-  font-size: 15px;
-
-  box-sizing: border-box;
+  font-size:14px;
 }
 
 /* TEXTAREA */
-textarea {
-  min-height: 100px;
-  resize: vertical;
+textarea{
+
+  min-height:130px;
+
+  resize:vertical;
 }
 
 /* BUTTON */
-button {
+button{
 
-  width: 100%;
+  width:100%;
 
-  padding: 14px;
+  padding:13px;
 
-  margin-top: 10px;
+  margin-top:12px;
 
-  border-radius: 10px;
+  border:none;
 
-  border: none;
+  border-radius:14px;
 
-  background: linear-gradient(135deg, #f59e0b, #f97316);
+  background:
+  linear-gradient(135deg,#f59e0b,#ff7b00);
 
-  color: white;
+  color:white;
 
-  font-weight: 600;
+  font-size:15px;
 
-  font-size: 16px;
+  font-weight:600;
 
-  cursor: pointer;
+  cursor:pointer;
 
-  transition: 0.3s;
+  transition:0.3s;
 }
 
-button:hover {
-  opacity: 0.9;
-  transform: scale(1.01);
+button:hover{
+
+  opacity:0.92;
+
+  transform:translateY(-2px);
 }
 
-/* PRODUCT LIST */
-#list {
+/* 🔥 PRODUCT LIST */
+#list{
 
-  margin-top: 25px;
+  margin-top:28px;
 
-  display: flex;
+  display:flex;
 
-  flex-direction: column;
+  flex-wrap:wrap;
 
-  gap: 15px;
+  gap:18px;
+
+  justify-content:center;
 }
 
-/* PRODUCT CARD */
-#list div {
+/* 🔥 PRODUCT CARD */
+#list div{
 
-  background: #334155;
+  width:250px; /* 🔥 SMALL CARD */
 
-  padding: 15px;
+  background:#1e293b;
 
-  border-radius: 14px;
+  padding:14px;
 
-  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  border-radius:18px;
+
+  box-shadow:
+  0 0 15px rgba(0,0,0,0.3);
+
+  transition:0.3s;
+}
+
+#list div:hover{
+
+  transform:translateY(-4px);
 }
 
 /* IMAGE */
-#list img {
+#list img{
 
-  width: 90px;
+  width:100%;
 
-  height: 90px;
+  height:180px; /* 🔥 SMALL IMAGE */
 
-  object-fit: cover;
+  object-fit:cover;
 
-  border-radius: 10px;
+  border-radius:12px;
 
-  margin-bottom: 10px;
+  margin-bottom:10px;
+}
+
+/* PRODUCT NAME */
+#list b{
+
+  font-size:18px;
+
+  display:block;
+
+  margin-bottom:5px;
+}
+
+/* TEXT */
+#list p{
+
+  font-size:13px;
+
+  color:#cbd5e1;
+}
+
+/* BUTTONS */
+#list button{
+
+  width:auto;
+
+  padding:7px 13px;
+
+  margin-top:10px;
+
+  margin-right:8px;
+
+  border-radius:10px;
+
+  font-size:13px;
 }
 
 /* DELETE BUTTON */
-#list button {
+#list button:last-child{
 
-  width: auto;
+  background:crimson;
+}
 
-  padding: 7px 14px;
+/* MOBILE */
+@media(max-width:768px){
 
-  margin-top: 10px;
+  .center{
 
-  background: crimson;
+    padding:14px;
+  }
 
-  font-size: 14px;
+  h2,
+  h3{
+
+    font-size:24px;
+  }
+
+  #list{
+
+    flex-direction:column;
+
+    align-items:center;
+  }
+
+  #list div{
+
+    width:100%;
+
+    max-width:280px;
+  }
+
+  #list img{
+
+    height:170px;
+  }
 }
