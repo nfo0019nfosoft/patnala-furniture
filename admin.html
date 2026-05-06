@@ -2,124 +2,69 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Admin Dashboard</title>
-
-  <!-- CSS -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Admin Panel</title>
   <link rel="stylesheet" href="admin.css">
-
-  <!-- ICONS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
-
 <body>
 
 <div class="center">
 
-  <!-- 🔐 LOGIN -->
+  <!-- 🔐 LUXURY LOGIN -->
   <div id="loginBox">
-
-    <h2>
-      <i class="fas fa-user-shield"></i>
-      Admin Login
-    </h2>
-
+    <h2><i class="fas fa-shield-halved"></i><br>Portal Access</h2>
+    <p style="color: #64748b; font-size: 13px; margin-bottom: 20px;">Enter credentials to manage showroom</p>
+    
     <input id="username" placeholder="Username">
-
-    <input id="password"
-           type="password"
-           placeholder="Password">
-
+    <input id="password" type="password" placeholder="Password">
+    
     <button onclick="login()">
-      <i class="fas fa-lock"></i>
-      Login
+      UNAUTHENTICATE <i class="fas fa-arrow-right" style="margin-left: 8px;"></i>
     </button>
-
   </div>
 
-
-  <!-- 🎛️ DASHBOARD -->
+  <!-- 🎛️ PREMIUM DASHBOARD -->
   <div id="dashboard" style="display:none;">
+    <h2><i class="fas fa-crown" style="color: #fbbf24;"></i> Dashboard</h2>
 
-    <h2>
-      <i class="fas fa-gauge"></i>
-      Dashboard
-    </h2>
+    <div style="max-width: 600px; margin: 0 auto;">
+        <input id="collectionName" placeholder="Collection (e.g. Royal Gold)">
+        <input id="name" placeholder="Product Name">
+        <input id="price" placeholder="Price (₹)">
+        
+        <select id="category">
+          <option value="cot">🛏  Cot</option>
+          <option value="sofa">🛋  Sofa Sets</option>
+          <option value="diwan">🪵 Diwan Cot</option>
+          <option value="chair">🪑  Chair</option>
+          <option value="accessories">🧩  Accessories</option>
+          <option value="marriage">💍 Marriage Kit</option>
+        </select>
 
-    <!-- PRODUCT FORM -->
-<input id="collectionName"
-       placeholder="Collection Name">
+        <input id="image" placeholder="High-Res Image URL">
+        <textarea id="description" placeholder="Write a captivating description..."></textarea>
 
-    <!-- BIG HEADING -->
-    <input id="name"
-           placeholder="Product Name">
+        <div class="button-row">
+          <button class="add-btn" onclick="addProduct()">
+            <i class="fas fa-plus-circle"></i> Publish Product
+          </button>
+          <button class="logout-btn" onclick="logout()">
+            <i class="fas fa-power-off"></i> Log Out
+          </button>
+        </div>
+    </div>
 
-    <!-- PRICE -->
-    <input id="price"
-           placeholder="Price">
+    <hr style="margin: 50px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.05);">
 
-    <!-- SMALL HEADING -->
-    <select id="category">
-
-      <option value="cot">
-        🛏 Cot
-      </option>
-
-      <option value="sofa">
-        🛋 Sofa Sets
-      </option>
-
-      <option value="diwan">
-        🪵 Diwan Cot
-      </option>
-
-      <option value="chair">
-        🪑 Chair
-      </option>
-
-      <option value="accessories">
-        🧩 Accessories
-      </option>
-
-      <option value="marriage">
-        💍 Marriage Kit
-      </option>
-
-    </select>
-
-    <!-- IMAGE -->
-    <input id="image"
-           placeholder="Image URL">
-
-    <!-- DESCRIPTION -->
-    <textarea id="description"
-              placeholder="Description"></textarea>
-
-    <!-- ADD BUTTON -->
-    <button onclick="addProduct()">
-      <i class="fas fa-plus"></i>
-      Add Product
-    </button>
-
-    <!-- LOGOUT -->
-    <button onclick="logout()">
-      <i class="fas fa-right-from-bracket"></i>
-      Logout
-    </button>
-
-    <!-- PRODUCT LIST -->
-    <h3>
-      <i class="fas fa-box"></i>
-      Products
-    </h3>
-
-    <div id="list"></div>
-
+    <h3><i class="fas fa-layer-group"></i> Live Inventory</h3>
+    <div id="list">
+        <!-- Products will appear here with premium cards -->
+    </div>
   </div>
 
 </div>
 
-<!-- JS -->
 <script src="admin.js"></script>
-
 </body>
 </html>
